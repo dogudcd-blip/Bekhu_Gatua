@@ -1,1 +1,0 @@
-# Bekhu_Gatua
